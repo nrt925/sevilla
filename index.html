@@ -1,0 +1,246 @@
+<html>
+<head>
+  <title>Sevilla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    .nav {
+      position: sticky;
+      top: 0;
+      background-color: #fff;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .nav a {
+      text-decoration: none;
+      color: #333;
+      margin-right: 2rem;
+    }
+    .hero {
+      background-image: linear-gradient(to bottom, #f7f7f7, #fff);
+      padding: 10rem 2rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .rating {
+      color: #ffd700;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .cta {
+      background-color: #333;
+      color: #fff;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .about {
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .about p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .services {
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .services h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .services li {
+      margin-bottom: 1rem;
+    }
+    .services li h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .booking {
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .booking h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .booking form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .booking input, .booking select {
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border: none;
+      border-radius: 0.5rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .booking button {
+      background-color: #333;
+      color: #fff;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .contact {
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .contact h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .contact p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .contact iframe {
+      width: 100%;
+      height: 30rem;
+      border: none;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background-color: #25D366;
+      color: #fff;
+      padding: 1rem;
+      border: none;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+    .footer {
+      background-color: #333;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    .animate {
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .animate.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <h1>Sevilla</h1>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Menu</a></li>
+      <li><a href="#booking">Booking</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <section id="hero" class="hero animate">
+    <h1>Sevilla</h1>
+    <p>Chic Spanish-themed hotel restaurant with alfresco tables & a Southern Europe & Moroccan menu.</p>
+    <p class="rating">4.5 stars (1917 reviews)</p>
+    <button class="cta" onclick="window.location.href='#booking'">Book a Table</button>
+    <button class="cta" onclick="window.location.href='#contact'">Get in Touch</button>
+  </section>
+  <section id="about" class="about animate">
+    <h2>About Us</h2>
+    <p>Sevilla is a chic Spanish-themed hotel restaurant with alfresco tables & a Southern Europe & Moroccan menu. Our restaurant is located in the heart of New Delhi, and we offer a unique dining experience that will transport you to the sun-kissed hills of Spain.</p>
+  </section>
+  <section id="services" class="services animate">
+    <h2>Our Menu</h2>
+    <ul>
+      <li>
+        <h3>Tortilla de Patatas</h3>
+        <p>A traditional Spanish omelette made with potatoes, onions, and garlic.</p>
+      </li>
+      <li>
+        <h3>Gazpacho</h3>
+        <p>A refreshing cold soup made from tomatoes, peppers, cucumbers, and bread.</p>
+      </li>
+      <li>
+        <h3>Paella Valenciana</h3>
+        <p>A classic Spanish dish made with saffron-infused rice, chicken, rabbit, and vegetables.</p>
+      </li>
+      <li>
+        <h3>Chakchouka</h3>
+        <p>A spicy North African stew made with eggs, tomatoes, peppers, and onions.</p>
+      </li>
+    </ul>
+  </section>
+  <section id="booking" class="booking animate">
+    <h2>Book a Table</h2>
+    <form action="https://formspree.io/f/xyz" method="POST">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="tel" name="phone" placeholder="Phone" required>
+      <input type="date" name="date" placeholder="Date" required>
+      <input type="time" name="time" placeholder="Time" required>
+      <select name="guests" required>
+        <option value="">Number of Guests</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select>
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+  <section id="contact" class="contact animate">
+    <h2>Get in Touch</h2>
+    <p>Phone: +91 11 3955 5000</p>
+    <p>Address: The Claridges, Hotel 12, Dr APJ Abdul Kalam Rd, Tees January Road Area, Motilal Nehru Marg Area, New Delhi, Delhi 110011, India</p>
+    <iframe src="https://www.google.com/maps?q=28.6006514,77.2163774&output=embed" frameborder="0" style="border:0"></iframe>
+  </section>
+  <button class="whatsapp" onclick="window.location.href='https://wa.me/91'">WhatsApp</button>
+  <footer class="footer">
+    <p>&copy; 2024 Sevilla. All Rights Reserved.</p>
+  </footer>
+  <script>
+    window.addEventListener('scroll', function() {
+      const animateElements = document.querySelectorAll('.animate');
+      animateElements.forEach(function(element) {
+        const top = element.getBoundingClientRect().top;
+        const height = window.innerHeight;
+        if (top < height) {
+          element.classList.add('show');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
